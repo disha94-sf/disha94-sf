@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Disha 👋
 
-<!--
-**disha94-sf/disha94-sf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Salesforce Developer with experience building end-to-end business solutions using Apex, LWC, Flows, and integrations.
 
-Here are some ideas to get you started:
+Recently, I've been exploring WordPress development and open source, with a focus on building tools that connect WordPress and Salesforce.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working on
+
+- WordPress → Salesforce Connector
+- Open-source Salesforce utilities
+- AI-powered developer tools
+
+## Tech
+
+Salesforce
+Apex
+LWC
+WordPress
+PHP
+JavaScript
+REST APIs
+Git

@@ -13,11 +13,11 @@ I'm a Salesforce Developer with experience building end-to-end business solution
 ## 🌍 Open source contributions
 
 **Merged**
+- [pmd/pmd#7417](https://github.com/pmd/pmd/pull/7417): made Apex rules report the class name instead of the whole class body, fixing ApexSharingViolations for inner classes
 - [pozil/sfdc-ui-lookup-lwc#165](https://github.com/pozil/sfdc-ui-lookup-lwc/pull/165): added a `keepSearchOnSelection` option so users can pick several records from one search in multi-select lookups
 
 **In review**
 - [pmd/pmd#7391](https://github.com/pmd/pmd/pull/7391): fixed false positives in the ApexCRUDViolation rule caused by case-sensitive object names
-- [pmd/pmd#7417](https://github.com/pmd/pmd/pull/7417): made ApexSharingViolations point at the class name instead of the whole inner class
 - [salesforce/eslint-plugin-lwc#237](https://github.com/salesforce/eslint-plugin-lwc/pull/237): fixed a crash and wrong results in the GraphQL wire adapter rule
 - [mitchspano/trigger-actions-framework#217](https://github.com/mitchspano/trigger-actions-framework/pull/217): made bypass tests work in namespaced orgs
 - [forcedotcom/git2gus#198](https://github.com/forcedotcom/git2gus/pull/198): replaced console logging with the Winston logger

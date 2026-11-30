@@ -7,8 +7,19 @@ I'm a Salesforce Developer with experience building end-to-end business solution
 
 | Project | What it does |
 | --- | --- |
-| [**sf-code-doctor**](https://github.com/disha94-sf/sf-code-doctor) | A fast, zero-config scanner that catches common Apex mistakes before you commit: hard-coded record IDs, and SOQL or DML inside loops. Works locally and in CI. |
+| [**sf-code-doctor**](https://github.com/disha94-sf/sf-code-doctor) | A fast, zero-config scanner that catches common Apex mistakes before you commit: hard-coded record IDs, SOQL/DML inside loops, missing sharing declarations and tests without assertions. Works locally, in CI and in GitHub code scanning. |
 | [**salesforce-lwc-recipes**](https://github.com/disha94-sf/salesforce-lwc-recipes) | Reusable Lightning Web Components with Apex examples, utilities, and best practices. |
+
+## 🌍 Open source contributions
+
+**Merged**
+- [pozil/sfdc-ui-lookup-lwc#165](https://github.com/pozil/sfdc-ui-lookup-lwc/pull/165): added a `keepSearchOnSelection` option so users can pick several records from one search in multi-select lookups
+
+**In review**
+- [pmd/pmd#7391](https://github.com/pmd/pmd/pull/7391): fixed false positives in the ApexCRUDViolation rule caused by case-sensitive object names
+- [salesforce/eslint-plugin-lwc#237](https://github.com/salesforce/eslint-plugin-lwc/pull/237): fixed a crash and wrong results in the GraphQL wire adapter rule
+- [mitchspano/trigger-actions-framework#217](https://github.com/mitchspano/trigger-actions-framework/pull/217): made bypass tests work in namespaced orgs
+- [forcedotcom/git2gus#198](https://github.com/forcedotcom/git2gus/pull/198): replaced console logging with the Winston logger
 
 ## 🔨 Currently working on
 

@@ -18,6 +18,7 @@ I'm a Salesforce Developer with experience building end-to-end business solution
 - [pozil/sfdc-ui-lookup-lwc#165](https://github.com/pozil/sfdc-ui-lookup-lwc/pull/165): added a `keepSearchOnSelection` option so users can pick several records from one search in multi-select lookups
 
 **In review**
+- [salesforce/lwc#5972](https://github.com/salesforce/lwc/pull/5972): corrected `className` types in the LWC engine to match the values components actually pass
 - [pmd/pmd#7391](https://github.com/pmd/pmd/pull/7391): fixed false positives in the ApexCRUDViolation rule caused by case-sensitive object names
 - [salesforce/eslint-plugin-lwc#237](https://github.com/salesforce/eslint-plugin-lwc/pull/237): fixed a crash and wrong results in the GraphQL wire adapter rule
 - [mitchspano/trigger-actions-framework#217](https://github.com/mitchspano/trigger-actions-framework/pull/217): made bypass tests work in namespaced orgs
